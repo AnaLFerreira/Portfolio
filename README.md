@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Portfólio de Seu Nome
 
 <!-- ALTERE: este arquivo aparece na página do repositório no GitHub -->
@@ -15,3 +16,7 @@ Página pessoal com minha formação, habilidades e projetos.
 ## Como rodar no computador
 
 Abra o `index.html` com a extensão Live Server do VS Code.
+=======
+# Portfolio
+Portfólio profissional
+>>>>>>> 084553a955854320a74c8280561cc708cca23e5b
