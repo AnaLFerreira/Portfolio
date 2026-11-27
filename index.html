@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ALTERE: troque pelo Ana Reis e pela sua area -->
+  <title>Ana Reis | Analisata de Qualidade de Software</title>
+  <meta name="description" content="Portfolio de Ana Reis, estudante de Engenharia de Software. Projetos em HTML, CSS e JavaScript.">
+
+  <!-- ALTERE (opcional): o icone da aba fica em img/favicon.svg; troque SN pelas suas iniciais -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ========== CABECALHO E MENU ========== -->
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <!-- ALTERE: suas iniciais ou seu primeiro nome -->
+      <a class="logo" href="#inicio">Ana Reis</a>
+
+      <button class="botao-menu" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="visualmente-oculto">Abrir menu</span>
+        ☰
+      </button>
+
+      <nav aria-label="Principal">
+        <ul class="menu" id="menu">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ========== APRESENTACAO (primeira coisa que o recrutador ve) ========== -->
+    <section class="apresentacao" id="inicio">
+      <div class="container apresentacao-conteudo">
+
+        <!-- ALTERE: coloque sua foto na pasta img com o nome foto-perfil.jpg
+             (quadrada, rosto bem iluminado, fundo simples). O alt deve ter Ana Reis. -->
+        <img class="foto" src="img/foto-perfil.jpg" alt="Foto de Ana Reis" width="220" height="220">
+
+        <div>
+          <p class="saudacao">Olá, eu sou Ana Larissa Reis</p>
+          <!-- ALTERE: Ana Reis completo ou como quer ser chamado(a) -->
+          <h1>Ana Larissa dos Reis Ferreira</h1>
+          <!-- ALTERE: o que voce faz ou quer fazer -->
+          <p class="cargo">Analista de Qualidade de Software Pl - Certicada CTFL</p>
+          <!-- ALTERE: uma ou duas frases sobre voce -->
+          <p class="resumo">
+            Estudante de Segunda Graduação em Engenharia de Software, com uma carreira anterior em Comércio Exterior. Apaixonada por inovação e tecnologia.</p>
+
+          <div class="botoes">
+            <a class="botao" href="#projetos">Ver projetos</a>
+            <a class="botao botao-secundario" href="#contato">Entrar em contato</a>
+            <!-- OPCIONAL: se tiver curriculo em PDF, coloque na pasta docs
+                 e tire o comentario da linha abaixo -->
+            <a class="botao botao-secundario" href="docs/curriculo.pdf" download>Baixar currículo</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== SOBRE MIM ========== -->
+    <section class="secao" id="sobre">
+      <div class="container">
+        <h2>Sobre mim</h2>
+        <!-- ALTERE: escreva 2 ou 3 paragrafos curtos (veja sugestoes no INSTRUCOES.md) -->
+        <p>
+          Formada em Comércio Exterior, em 2023 embarquei no desafio de ingressar no mundo da tecnologia por meio da construção de uma ferramenta de logística internacional.
+        </p>
+        <p>
+          Hoje atuo como QA Pleno em uma consultoria multinacional chamada Ernest & Young, com foco em análise de requisitos, testes manuais e gestão de testes. Busco constantemente aprimorar minhas habilidades técnicas e de comunicação, visando contribuir para a excelência dos produtos e serviços oferecidos. Trabalho com diferentes equipes de projetos paralelos, organizando meu tempo para garantir a qualidade em cada entrega, além das iniciativas que atuo como o Women in Tech que tem objetivo de incentivar a participação de mulheres na área de tecnologia, e QA Connect que tem o objetivo de promover a troca de conhecimentos e experiências entre profissionais da área. Meu desafio é atuar com testes automatizados, aplicando meus conhecimentos para criar soluções eficientes e inovadoras.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== FORMACAO (escolaridade e cursos) ========== -->
+    <section class="secao secao-alternada" id="formacao">
+      <div class="container">
+        <h2>Formação</h2>
+
+        <ul class="lista-formacao">
+          <!-- ALTERE: um <li> para cada curso. Copie e cole o bloco para adicionar mais. -->
+          <li class="item-formacao">
+            <h3>Engenharia de Software</h3>
+            <p class="instituicao">CEUNSP</p>
+            <p class="periodo">Início em 2026 · Previsão de conclusão em 2030</p>
+          </li>
+
+          <li class="item-formacao">
+            <h3>Pós Graduação em Engenharia de Qualidade do Software</h3>
+            <p class="instituicao">PUC Minas</p>
+            <p class="periodo">Início em 2024 · Previsão de conclusão em 2025</p>
+          </li>
+
+          <li class="item-formacao">
+            <h3>Pós Graduação em Negócios Internacionais</h3>
+            <p class="instituicao">Max Plank</p>
+            <p class="periodo">Início em 2021 · Previsão de conclusão em 2022</p>
+          </li>
+
+           <li class="item-formacao">
+            <h3>Tecnologia em Comércio Exterior</h3>
+            <p class="instituicao">CEUNSP</p>
+            <p class="periodo">Início em 2019 · Previsão de conclusão em 2020</p>
+          </li>
+
+          <!-- Cursos livres e certificados tambem contam -->
+          <li class="item-formacao">
+            <h3>Eletroeletrônica</h3>
+            <p class="instituicao">SENAI</p>
+            <p class="periodo">Concluído em 2018 · 2 anos</p>
+          </li>
+
+          <li class="item-formacao">
+            <h3>Ensino Médio</h3>
+            <p class="instituicao">E.E. Prof. Antônio de Pádua</p>
+            <p class="periodo">Concluído em 2016</p>
+          </li>
+
+          
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== HABILIDADES ========== -->
+    <section class="secao" id="habilidades">
+      <div class="container">
+        <h2>Habilidades</h2>
+        <!-- ALTERE: deixe so o que voce realmente sabe usar. Apague ou adicione <li>. -->
+        <ul class="lista-habilidades">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>Git e GitHub</li>
+          <li>Jira e Confluence</li>
+          <li>Almoctane e Kanbanize</li>
+          <li>Devops</li>
+          <li>Cypress e Selenium WEB Driver</li>
+          <li>Postman</li>
+          <li>Inglês B2</li>
+          <li>Metodologia Ágil</li>
+          <li>Scrum</li>
+          <li>Waterfall</li>
+          <li>Análise de Requisitos</li>
+          <li>Gestão de Backlog</li>
+          <li>Gestão de Bugs</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== PROJETOS ========== -->
+    <section class="secao secao-alternada" id="projetos">
+      <div class="container">
+        <h2>Projetos</h2>
+        <p>Alguns trabalhos que desenvolvi durante o curso e por conta própria.</p>
+
+        <div class="grade-projetos">
+
+          <!-- ALTERE: um <article> para cada projeto.
+               Imagem: print do projeto na pasta img (ex.: projeto-1.jpg).
+               Links: repositorio no GitHub e, se tiver, o site publicado. -->
+          <article class="card-projeto">
+            <img src="img/projeto-1.jpg" alt="Tela inicial da lista de tarefas" width="600" height="340">
+            <div class="card-conteudo">
+              <h3>Lista de tarefas</h3>
+              <p>Aplicação que adiciona, risca e remove tarefas e guarda tudo no navegador com localStorage.</p>
+              <ul class="tecnologias">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="links-projeto">
+                <a href="https://github.com/seu-usuario/lista-de-tarefas">Código</a>
+                <a href="https://seu-usuario.github.io/lista-de-tarefas/">Ver online</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTATO ========== -->
+    <section class="secao" id="contato">
+      <div class="container">
+        <h2>Contato</h2>
+        <p>Estou aberta a novas oportunidades. Fale comigo:</p>
+
+        <!-- ALTERE: seus links. Apague o que voce nao usa. -->
+        <ul class="lista-contato">
+          <li>
+            <span class="rotulo-contato">E-mail</span>
+            <a href="mailto:anahlarissareis@gmail.com">anahlarissareis@gmail.com</a>
+          </li>
+          <li>
+            <span class="rotulo-contato">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/ana-larissa-dos-reis-ferreira-06ba28145">linkedin.com/in/ana-larissa-dos-reis-ferreira-06ba28145</a>
+          </li>
+          <li>
+            <span class="rotulo-contato">GitHub</span>
+            <a href="https://github.com/AnaLFerreira">github.com/AnaLFerreira</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== RODAPE ========== -->
+  <footer class="rodape">
+    <div class="container">
+      <!-- ALTERE: Ana Reis. O ano e preenchido pelo script.js -->
+      <p>© <span id="ano"></span> Ana Reis. Feito com HTML, CSS e JavaScript.</p>
+      <p><a href="#inicio">Voltar ao topo</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
